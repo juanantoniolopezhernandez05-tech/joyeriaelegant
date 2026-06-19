@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link rel="stylesheet" href="style.css">
+    <title>VIDEOS</title>
+</head>
+<body>
+    <!--CODIGO DE LA BARRA DE NAVEGACIÓN-->
+    <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">"JOYERIA ELEGANCIA"</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menú</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">INICIO</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="videos.html">Videos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="productos.html">Catálogo de Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reparaciones.html">Reparaciones</a>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </div>  
+</nav>
+<br>
+<br>
+<br>
+<!--CODIGO DE LOS BANNERS-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="banners/Banner 1.png" class="d-block w-100" alt="banner 1">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/Banner 2.png" class="d-block w-100" alt="banner 2">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/Banner 3.png" class="d-block w-100" alt="banner 3">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/Banner 4.png" class="d-block w-100" alt="banne 4">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/Banner 5.png" class="d-block w-100" alt="banner 5">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<br>
+<br>
+<!--SECCIÓN DE VIDEOS-->
+<section class="videos container">
+    <h1 class="titulo">🎥 Nuestros Videos</h1>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="video-card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/mAVGPWjNw-8?si=18P2WzD5H0AogHSe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <h3>Joyas Exclusivas</h3>
+                <p>Descubre nuestra colección premium.</p>
+            </div>
+    </div>
+</section>
+ <!--PIE DE PAGINA-->
+    <footer class="footer">
+    <div class="container">
+        <h3>💎 JOYERÍA ELEGANCIA</h3>
+        <p>
+            Calidad, elegancia y confianza en cada joya.
+        </p>
+        <p>
+            📍 35 Av. 0-99 Comercio Las Flores, zona 10 de mixco, Guatemala.
+        </p>
+        <p>
+            📞 +502 4226-4206
+        </p>
+        <p>
+            📧 joyeriaele01@gmail.com
+        </p>
+        <p>
+            🕒 Lunes a Sábado: 8:00 AM - 6:00 PM
+        </p>
+        <hr>
+        <p>
+            © 2025 Joyería Elegancia | Todos los derechos reservados
+        </p>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script> 
+</body>
+</html>
